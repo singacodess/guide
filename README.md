@@ -1,27 +1,27 @@
-# BEST VIM CONFIGURATION EVER
+# traininglora
 ### want your vim to look exactly like this:  
-![Alt Text](https://github.com/mantinband/best-vim-config-ever/blob/master/gifs/playing_around.gif)
+![Alt Text](https://github.com/mantinband/traininglora/blob/master/gifs/playing_around.gif)
 
 ##### with all the best plugins like nerd-tree  
-![Alt Text](https://github.com/mantinband/best-vim-config-ever/blob/master/gifs/nerdtree.gif)
+![Alt Text](https://github.com/mantinband/traininglora/blob/master/gifs/nerdtree.gif)
 
 ##### and ctrl-p  
-![Alt Text](https://github.com/mantinband/best-vim-config-ever/blob/master/gifs/ctrlp.gif)
+![Alt Text](https://github.com/mantinband/traininglora/blob/master/gifs/ctrlp.gif)
 
 ##### and fugitive 
-![Alt Text](https://github.com/mantinband/best-vim-config-ever/blob/master/gifs/fugitive.gif)
+![Alt Text](https://github.com/mantinband/traininglora/blob/master/gifs/fugitive.gif)
 
 ##### and googles search-index  
-![Alt Text](https://github.com/mantinband/best-vim-config-ever/blob/master/gifs/search.gif)
+![Alt Text](https://github.com/mantinband/traininglora/blob/master/gifs/search.gif)
 
 ##### and of course airline's legendary power-line:  
-![Alt Text](https://github.com/mantinband/best-vim-config-ever/blob/master/gifs/buffers.gif)
+![Alt Text](https://github.com/mantinband/traininglora/blob/master/gifs/buffers.gif)
 
 ##### and if thats not enough there are a couple of beautiful shtiks like marks for trailing white spaces  
-![Alt Text](https://github.com/mantinband/best-vim-config-ever/blob/master/gifs/extra_spaces.gif)
+![Alt Text](https://github.com/mantinband/traininglora/blob/master/gifs/extra_spaces.gif)
 
 ##### and function folds  
-![Alt Text](https://github.com/mantinband/best-vim-config-ever/blob/master/gifs/folds.gif)
+![Alt Text](https://github.com/mantinband/traininglora/blob/master/gifs/folds.gif)
 
 
 ## want your vim to look exactly the same ? 

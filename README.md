@@ -1,4 +1,4 @@
-# traininglora
+# guide
 ### want your vim to look exactly like this:  
 ![Alt Text](https://github.com/mantinband/traininglora/blob/master/gifs/playing_around.gif)
 
